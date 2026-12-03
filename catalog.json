@@ -1,0 +1,729 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "id": "andorra-map",
+      "kind": "map",
+      "bytes": 14203881,
+      "sha256": "024b054ac885a8837f9d2303274d6fb9352bfdc6d49741a74f761b3492f98eb3",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/024b054ac885a8837f9d2303274d6fb9352bfdc6d49741a74f761b3492f98eb3"
+    },
+    {
+      "id": "andorra-routing",
+      "kind": "routing",
+      "bytes": 21831680,
+      "sha256": "a4901656ab01997c874975d725abe44326d5a779e9f1a742344de9330dff0768",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/2d01bd6720e37a09bf9c8423512d32578e0533d9f4691efa1c9f764258fbf6f6",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 10110908,
+        "sha256": "2d01bd6720e37a09bf9c8423512d32578e0533d9f4691efa1c9f764258fbf6f6"
+      }
+    },
+    {
+      "id": "andorra-search",
+      "kind": "search",
+      "bytes": 2502656,
+      "sha256": "32147e3cbdb604e2f7008707aa58829e82c2cbedccf4786c14b63d8ec1964a33",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/b1d746c123ec2868308b3770925cb2fe0b99dde656bdf850dbc9aed1346f20c8",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 1185095,
+        "sha256": "b1d746c123ec2868308b3770925cb2fe0b99dde656bdf850dbc9aed1346f20c8"
+      }
+    },
+    {
+      "id": "es-an-map",
+      "kind": "map",
+      "bytes": 308526945,
+      "sha256": "5e8cdcba1dc975b680590ce87904a2f9a50b9dd3579a0e5b9591bae87673d8c8",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/5e8cdcba1dc975b680590ce87904a2f9a50b9dd3579a0e5b9591bae87673d8c8"
+    },
+    {
+      "id": "es-an-routing",
+      "kind": "routing",
+      "bytes": 412784640,
+      "sha256": "f7970badab953ba8da59af1c023eb04df8b3433c692e17dc7b382992ca9a984a",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/f5130e5d946b32d6b2183c865e2886dd915586ae6a9a29816887bfebbaeda214",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 172812948,
+        "sha256": "f5130e5d946b32d6b2183c865e2886dd915586ae6a9a29816887bfebbaeda214"
+      }
+    },
+    {
+      "id": "es-an-search",
+      "kind": "search",
+      "bytes": 215273472,
+      "sha256": "e0c2afa3865f495f599df65698040c716797b26440a1c089d7600c489af4865f",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/3c85ee430b799129a98b5f8d3316ab0b98f3e4667c6361f3ce190e8a33b87249",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 91818896,
+        "sha256": "3c85ee430b799129a98b5f8d3316ab0b98f3e4667c6361f3ce190e8a33b87249"
+      }
+    },
+    {
+      "id": "es-ar-map",
+      "kind": "map",
+      "bytes": 253740121,
+      "sha256": "e96c83d8924612da19573010c574cf702ffe044cf402019c321b71255aca4a2b",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/e96c83d8924612da19573010c574cf702ffe044cf402019c321b71255aca4a2b"
+    },
+    {
+      "id": "es-ar-routing",
+      "kind": "routing",
+      "bytes": 276838400,
+      "sha256": "49b6588d1d943d68f4ec75903b28374152c4402b40b7f38b2601e849d3592699",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/7e40f79a502268cbec2fa9827e66647a11ea03131685e61be6091c1913fb8ca7",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 124136013,
+        "sha256": "7e40f79a502268cbec2fa9827e66647a11ea03131685e61be6091c1913fb8ca7"
+      }
+    },
+    {
+      "id": "es-ar-search",
+      "kind": "search",
+      "bytes": 84344832,
+      "sha256": "10bb99755b77d8c35d3117ec66df4002685b0462712ea8ec1ac6223c363a71a2",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/f941f595bd2b2b7fbcdea336a04d16e7b5d05aafabed7f37b6dd34556d74198d",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 35901338,
+        "sha256": "f941f595bd2b2b7fbcdea336a04d16e7b5d05aafabed7f37b6dd34556d74198d"
+      }
+    },
+    {
+      "id": "es-as-map",
+      "kind": "map",
+      "bytes": 74367270,
+      "sha256": "ca2be9a63f0822071c031c19618029b45579274cd70683b210bdee2f7d369871",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/ca2be9a63f0822071c031c19618029b45579274cd70683b210bdee2f7d369871"
+    },
+    {
+      "id": "es-as-routing",
+      "kind": "routing",
+      "bytes": 93644800,
+      "sha256": "23382425c7b481db5f514f89209684a15c27c9cce9b74e71b8c2a89224367079",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/8c78c34facf61cf7f988c9f37304e35d6390c2174090f11812bce833350cf3a2",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 41583588,
+        "sha256": "8c78c34facf61cf7f988c9f37304e35d6390c2174090f11812bce833350cf3a2"
+      }
+    },
+    {
+      "id": "es-as-search",
+      "kind": "search",
+      "bytes": 30568448,
+      "sha256": "93ef9be53c90eb50aa4ab619aecba6f617725af942dd1158c5eee733835fd9a7",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/042cac18c468bda2d5951916f8a7ff2901e473ce916aff1dde47c3eea80bfc4d",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 14081263,
+        "sha256": "042cac18c468bda2d5951916f8a7ff2901e473ce916aff1dde47c3eea80bfc4d"
+      }
+    },
+    {
+      "id": "es-cb-map",
+      "kind": "map",
+      "bytes": 76055851,
+      "sha256": "aeaf6e9e60432db84def76ce8d4e099b315f67b4badbf639cc1fc27287b3aee8",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/aeaf6e9e60432db84def76ce8d4e099b315f67b4badbf639cc1fc27287b3aee8"
+    },
+    {
+      "id": "es-cb-routing",
+      "kind": "routing",
+      "bytes": 93839360,
+      "sha256": "96f27a5aefb661ad4473e0fba5be9e0b2e813462cb9a4563a058695f963840dc",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/f3f1eb2ec876e8694fde3222712813b4d153408b2a3939174830e5e72ec483b2",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 40447040,
+        "sha256": "f3f1eb2ec876e8694fde3222712813b4d153408b2a3939174830e5e72ec483b2"
+      }
+    },
+    {
+      "id": "es-cb-search",
+      "kind": "search",
+      "bytes": 33996800,
+      "sha256": "63a5acda20f80392de4d5d44445404189670744f8417e2f3bab5f1e678801d62",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/1c491aa2b9338898c8ad3e289dbe869e032afea0e5c89ef75bd13d0b6e979db4",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 14457948,
+        "sha256": "1c491aa2b9338898c8ad3e289dbe869e032afea0e5c89ef75bd13d0b6e979db4"
+      }
+    },
+    {
+      "id": "es-cl-map",
+      "kind": "map",
+      "bytes": 464703746,
+      "sha256": "88ed2a999ac93be882eb8ccb1b02725962f109ecb467c648565a21540685ed9e",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/88ed2a999ac93be882eb8ccb1b02725962f109ecb467c648565a21540685ed9e"
+    },
+    {
+      "id": "es-cl-routing",
+      "kind": "routing",
+      "bytes": 568678400,
+      "sha256": "18133b9182f17fdd8d0cf883febd98d9e2696132b93951293e10e119f674bf61",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/4c03e7ff281fd1419a3f16d0480f528f880e530d3036c106d6f415cc4d438240",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 244576202,
+        "sha256": "4c03e7ff281fd1419a3f16d0480f528f880e530d3036c106d6f415cc4d438240"
+      }
+    },
+    {
+      "id": "es-cl-search",
+      "kind": "search",
+      "bytes": 211718144,
+      "sha256": "9116784af56c0e0dd29c8fdd4a2e0f80842d5576736d49ac4cb019dd40024c9c",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/24f137a28dc658baa7bbb2359515a14640baa2cff25ec870a02a330d7fdeafe9",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 91932729,
+        "sha256": "24f137a28dc658baa7bbb2359515a14640baa2cff25ec870a02a330d7fdeafe9"
+      }
+    },
+    {
+      "id": "es-cm-map",
+      "kind": "map",
+      "bytes": 270211472,
+      "sha256": "70eded37d9e4a853d17dfc7a5d033fa9fc8beb07aa6d0af26c4d883b455bdde3",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/70eded37d9e4a853d17dfc7a5d033fa9fc8beb07aa6d0af26c4d883b455bdde3"
+    },
+    {
+      "id": "es-cm-routing",
+      "kind": "routing",
+      "bytes": 413480960,
+      "sha256": "9f94970e16169fc1451cbfddc31f1382ba4c389d1fe69403baee0664f168ff2f",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/204d8ff3ea5fb4b8d9408bcc1b01faeee2470d71caac0918330c52ccb3f0b894",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 175592122,
+        "sha256": "204d8ff3ea5fb4b8d9408bcc1b01faeee2470d71caac0918330c52ccb3f0b894"
+      }
+    },
+    {
+      "id": "es-cm-search",
+      "kind": "search",
+      "bytes": 117153792,
+      "sha256": "e3099d1adac88cc3c18bd9ad09c6b2925400e8992aa015157925c1c2f130ba98",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/cff1d39f7cee061b2f87df59ca4e518c73b7fcb5f281a2351579385057453423",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 50740442,
+        "sha256": "cff1d39f7cee061b2f87df59ca4e518c73b7fcb5f281a2351579385057453423"
+      }
+    },
+    {
+      "id": "es-ct-map",
+      "kind": "map",
+      "bytes": 349492740,
+      "sha256": "b88146c93081a27b85afab80515a957953073dee7419dd8937fd88d780ac2e4b",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/b88146c93081a27b85afab80515a957953073dee7419dd8937fd88d780ac2e4b"
+    },
+    {
+      "id": "es-ct-routing",
+      "kind": "routing",
+      "bytes": 409436160,
+      "sha256": "2eaca417d374e8dc7a46a1dd4dec26a81eb46076f481bf9ff29abae05f45ff65",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/ec61c8876779388ed97c0b8c498f402e013514cbdbc12dd08f7277ef703a2ae3",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 178680611,
+        "sha256": "ec61c8876779388ed97c0b8c498f402e013514cbdbc12dd08f7277ef703a2ae3"
+      }
+    },
+    {
+      "id": "es-ct-search",
+      "kind": "search",
+      "bytes": 348938240,
+      "sha256": "a833fc72220a37dc8ab5975ea874c8f2753cd421ca66b840effabcce38433383",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/b6201ee50ae8362cc2f022c3f01861791a8de1e7430b906d0431fdcb9f8816cc",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 142019204,
+        "sha256": "b6201ee50ae8362cc2f022c3f01861791a8de1e7430b906d0431fdcb9f8816cc"
+      }
+    },
+    {
+      "id": "es-ex-map",
+      "kind": "map",
+      "bytes": 116122959,
+      "sha256": "ab6f071813f785e95212564b51b529dd9f355abcbed211c780a9e1fa68f65287",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/ab6f071813f785e95212564b51b529dd9f355abcbed211c780a9e1fa68f65287"
+    },
+    {
+      "id": "es-ex-routing",
+      "kind": "routing",
+      "bytes": 153456640,
+      "sha256": "ec3fd7a48cb1226612305b6bc625a30c250f6a41b1724013d6bfd2c5ed5db5c4",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/19f8ed84d47cbbbce5bc466ba1dc428885f6d71d51ed7d8a0f54a4d3716f43a6",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 66237893,
+        "sha256": "19f8ed84d47cbbbce5bc466ba1dc428885f6d71d51ed7d8a0f54a4d3716f43a6"
+      }
+    },
+    {
+      "id": "es-ex-search",
+      "kind": "search",
+      "bytes": 61698048,
+      "sha256": "a8412b3cc0ab1ff0c661d1972d00405bbaa50019c63841b3d3cd60e318cdc981",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/8f67f9d1ab7ed1e006aae58ca39a7ac1190f11d3805d269f4ed9d7074524785f",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 25533852,
+        "sha256": "8f67f9d1ab7ed1e006aae58ca39a7ac1190f11d3805d269f4ed9d7074524785f"
+      }
+    },
+    {
+      "id": "es-ga-map",
+      "kind": "map",
+      "bytes": 226279253,
+      "sha256": "c0f112529820b2cdab99e1bf69f738c12d2f16ec7fcffda00ae3100ff9fff09a",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/c0f112529820b2cdab99e1bf69f738c12d2f16ec7fcffda00ae3100ff9fff09a"
+    },
+    {
+      "id": "es-ga-routing",
+      "kind": "routing",
+      "bytes": 322478080,
+      "sha256": "931ba50432c82229720bea0cffdd2c556ce123a218f85375503378cfb12bfd5d",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/885ef39d36257b12251f27b206914724b2c67d5410d5e58e111c0362a7c466aa",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 139088090,
+        "sha256": "885ef39d36257b12251f27b206914724b2c67d5410d5e58e111c0362a7c466aa"
+      }
+    },
+    {
+      "id": "es-ga-search",
+      "kind": "search",
+      "bytes": 91860992,
+      "sha256": "33c6d305c156a94db80f148678af5cac3d35801419e7f68d0275b101bb5d756d",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/a27c827ce70b4bffa93bdc16ae25e6252136793f71dc1d476dd772afb1b0d14d",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 42221999,
+        "sha256": "a27c827ce70b4bffa93bdc16ae25e6252136793f71dc1d476dd772afb1b0d14d"
+      }
+    },
+    {
+      "id": "es-mc-map",
+      "kind": "map",
+      "bytes": 75959537,
+      "sha256": "67f15e2edc0c32c4d3d1dffd870b519d28110a7b385408cb0f089f6323aac278",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/67f15e2edc0c32c4d3d1dffd870b519d28110a7b385408cb0f089f6323aac278"
+    },
+    {
+      "id": "es-mc-routing",
+      "kind": "routing",
+      "bytes": 147425280,
+      "sha256": "97cf11ab52c4f3525b12350f0e57c8e6de26985503428883a99a54b1f675a99a",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/2ec0613d7d8707b553ad6e2ce70bdfdf2a930de2eae9ce76f2c401b6b2d8fdc1",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 61673635,
+        "sha256": "2ec0613d7d8707b553ad6e2ce70bdfdf2a930de2eae9ce76f2c401b6b2d8fdc1"
+      }
+    },
+    {
+      "id": "es-mc-search",
+      "kind": "search",
+      "bytes": 30748672,
+      "sha256": "4c29564a3d3426fe188328876babed19f3ff310cc54f87828c7188651ede0c8b",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/1544b4abdec4f3b055e87c35dd5e6d16ef097a642298829fab33d13021486621",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 13556027,
+        "sha256": "1544b4abdec4f3b055e87c35dd5e6d16ef097a642298829fab33d13021486621"
+      }
+    },
+    {
+      "id": "es-md-map",
+      "kind": "map",
+      "bytes": 108786762,
+      "sha256": "4a7f24fca736f0f3678bc5e19a390db6a4fe8691dbdd3ece2013aeaa4fcfbeac",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/4a7f24fca736f0f3678bc5e19a390db6a4fe8691dbdd3ece2013aeaa4fcfbeac"
+    },
+    {
+      "id": "es-md-routing",
+      "kind": "routing",
+      "bytes": 246886400,
+      "sha256": "eaf61ca9ee9ece456cc6a5e3e85bee4649846324276c425bbc812f356ef534fb",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/63e83776d864ac00312bb62583c6ff7c52614014c382e33e447b287870712551",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 100195625,
+        "sha256": "63e83776d864ac00312bb62583c6ff7c52614014c382e33e447b287870712551"
+      }
+    },
+    {
+      "id": "es-md-search",
+      "kind": "search",
+      "bytes": 149446656,
+      "sha256": "c4d3cbd014ba2c6e4aa47bf0353c2791e27e9db3f0251b610ee3059a1686eefb",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/bb2899d1ec4be6805d486c50d41c9c4341840631c8b616aa4524664a0b1a6afb",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 62403158,
+        "sha256": "bb2899d1ec4be6805d486c50d41c9c4341840631c8b616aa4524664a0b1a6afb"
+      }
+    },
+    {
+      "id": "es-nc-map",
+      "kind": "map",
+      "bytes": 116326605,
+      "sha256": "fd12493f7e34f92fb325c107564a97937dd88da49297da9c3e191b20121414d6",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/fd12493f7e34f92fb325c107564a97937dd88da49297da9c3e191b20121414d6"
+    },
+    {
+      "id": "es-nc-routing",
+      "kind": "routing",
+      "bytes": 170024960,
+      "sha256": "71a49be52e228c1117468f4a085528ad347eda0e4c4bc36081436557cc82112c",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/c2c9d196d0e483725167ef997ae97eaaf4074c9319ebe294ab6a9a5d921d54de",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 73184154,
+        "sha256": "c2c9d196d0e483725167ef997ae97eaaf4074c9319ebe294ab6a9a5d921d54de"
+      }
+    },
+    {
+      "id": "es-nc-search",
+      "kind": "search",
+      "bytes": 56066048,
+      "sha256": "03f9c45f592b50dacda9dd5a725fbbbf1a764663af6e26544379517f785104b9",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/8ce802dfb7e5246578d22ef5fffa2ccbfeb64d9293110224de131c9c98d9dd74",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 23629124,
+        "sha256": "8ce802dfb7e5246578d22ef5fffa2ccbfeb64d9293110224de131c9c98d9dd74"
+      }
+    },
+    {
+      "id": "es-pv-map",
+      "kind": "map",
+      "bytes": 137555180,
+      "sha256": "32a120759f2378dcdfee67a198df0224d029673b5e09b714ed3b02154dacf901",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/32a120759f2378dcdfee67a198df0224d029673b5e09b714ed3b02154dacf901"
+    },
+    {
+      "id": "es-pv-routing",
+      "kind": "routing",
+      "bytes": 162088960,
+      "sha256": "3f17e6efdd9c217af0c812fba5d214e00a87534dd42b01f67dd8bd9ddade80d2",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/20cffe02ecc0ad5fd2f9da0b80db7040e688cc65f0ca2ae2c695017a8821b31f",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 69325583,
+        "sha256": "20cffe02ecc0ad5fd2f9da0b80db7040e688cc65f0ca2ae2c695017a8821b31f"
+      }
+    },
+    {
+      "id": "es-pv-search",
+      "kind": "search",
+      "bytes": 86917120,
+      "sha256": "b5f9df363c565bbf9702c1bc43ad944bc47ee4353f60e1512254771a17008fd3",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/beed5fe22808c334b27079a06a5891fc639a89eebe00f88fcb6389495f9d6658",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 36139591,
+        "sha256": "beed5fe22808c334b27079a06a5891fc639a89eebe00f88fcb6389495f9d6658"
+      }
+    },
+    {
+      "id": "es-ri-map",
+      "kind": "map",
+      "bytes": 53200179,
+      "sha256": "e550e0df56116bc4489faba880a96c71751ebdda3cf044387cd398db3c0cccdb",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/e550e0df56116bc4489faba880a96c71751ebdda3cf044387cd398db3c0cccdb"
+    },
+    {
+      "id": "es-ri-routing",
+      "kind": "routing",
+      "bytes": 106854400,
+      "sha256": "5696447ee2572b1f085857c5557aea1ac8045a1dffa6fc0b423f16108008c3e6",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/5ef8b354af11288139925480eb57493698c3ced51292411f745c10272cdc27e3",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 46037827,
+        "sha256": "5ef8b354af11288139925480eb57493698c3ced51292411f745c10272cdc27e3"
+      }
+    },
+    {
+      "id": "es-ri-search",
+      "kind": "search",
+      "bytes": 15994880,
+      "sha256": "b628ad8336ebf25c7e31510a0c33a5aa6bfe97c424fa0db7f666340157ec41e9",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/778aa44523953802b08cdf89da984926a019e268b5874105468febf6bb575563",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 7202269,
+        "sha256": "778aa44523953802b08cdf89da984926a019e268b5874105468febf6bb575563"
+      }
+    },
+    {
+      "id": "es-vc-map",
+      "kind": "map",
+      "bytes": 193775124,
+      "sha256": "7d186efb2bb91d19ead03a75dc580fd62125085eadfcf9573fe69f9c3995101d",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/7d186efb2bb91d19ead03a75dc580fd62125085eadfcf9573fe69f9c3995101d"
+    },
+    {
+      "id": "es-vc-routing",
+      "kind": "routing",
+      "bytes": 323676160,
+      "sha256": "852eb03c982ab6d7ab672ba442c4dfdd80045604550f7e4af725ed0ae5197b8c",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/57b236d6ccd0851b6568eec1f3452d9bc2a2d92796346056daa03541d34feb80",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 134513947,
+        "sha256": "57b236d6ccd0851b6568eec1f3452d9bc2a2d92796346056daa03541d34feb80"
+      }
+    },
+    {
+      "id": "es-vc-search",
+      "kind": "search",
+      "bytes": 175435776,
+      "sha256": "464b19c583778a8d5cc9d993854a567ac9cc41a75ed32ec8e290af1bf75fdfab",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/5ace76349928f4f3077f8643f687858c229a5dc1b68aff413d369ca9dd6838be",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 72079416,
+        "sha256": "5ace76349928f4f3077f8643f687858c229a5dc1b68aff413d369ca9dd6838be"
+      }
+    },
+    {
+      "id": "portugal-map",
+      "kind": "map",
+      "bytes": 575735443,
+      "sha256": "13f17aae9ff41aade7aeee9851d8b335d4de495077eda85b2f620e8511b2e68e",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/13f17aae9ff41aade7aeee9851d8b335d4de495077eda85b2f620e8511b2e68e"
+    },
+    {
+      "id": "portugal-routing",
+      "kind": "routing",
+      "bytes": 684195840,
+      "sha256": "f1d8d35c46502d9dafa1567a8cfe0671b4b7d7e35c3df7ac6aed45fa3133fa46",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/bbfbd0f23df327f217c1e472d781a284d97600eac24a84e488a42b8c58f23add",
+      "graphBuild": "05f34efac9a109c09694efe3de138e6c7c0d73f03ac6012480c62161044c0eac",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 291087056,
+        "sha256": "bbfbd0f23df327f217c1e472d781a284d97600eac24a84e488a42b8c58f23add"
+      }
+    },
+    {
+      "id": "portugal-search",
+      "kind": "search",
+      "bytes": 405368832,
+      "sha256": "a3a69967a8abd6aaefc6c37bf31ec9434690a5bdb6b385bb086787d8f616e1c0",
+      "url": "https://github.com/curveoapp/curveo-mapas/releases/download/iberia-20261202/5692f9406b01a94b9566c15fe4948f0b0b67b5a23e9a6bc327c71679de61e607",
+      "download": {
+        "encoding": "gzip",
+        "bytes": 167123452,
+        "sha256": "5692f9406b01a94b9566c15fe4948f0b0b67b5a23e9a6bc327c71679de61e607"
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "andorra",
+      "name": "Andorra",
+      "files": [
+        "andorra-map",
+        "andorra-routing",
+        "andorra-search"
+      ]
+    },
+    {
+      "id": "es-an",
+      "name": "Andalucía",
+      "files": [
+        "es-an-map",
+        "es-an-routing",
+        "es-an-search"
+      ]
+    },
+    {
+      "id": "es-ar",
+      "name": "Aragón",
+      "files": [
+        "es-ar-map",
+        "es-ar-routing",
+        "es-ar-search"
+      ]
+    },
+    {
+      "id": "es-as",
+      "name": "Asturias",
+      "files": [
+        "es-as-map",
+        "es-as-routing",
+        "es-as-search"
+      ]
+    },
+    {
+      "id": "es-cb",
+      "name": "Cantabria",
+      "files": [
+        "es-cb-map",
+        "es-cb-routing",
+        "es-cb-search"
+      ]
+    },
+    {
+      "id": "es-cl",
+      "name": "Castilla y León",
+      "files": [
+        "es-cl-map",
+        "es-cl-routing",
+        "es-cl-search"
+      ]
+    },
+    {
+      "id": "es-cm",
+      "name": "Castilla-La Mancha",
+      "files": [
+        "es-cm-map",
+        "es-cm-routing",
+        "es-cm-search"
+      ]
+    },
+    {
+      "id": "es-ct",
+      "name": "Cataluña",
+      "files": [
+        "es-ct-map",
+        "es-ct-routing",
+        "es-ct-search"
+      ]
+    },
+    {
+      "id": "es-ex",
+      "name": "Extremadura",
+      "files": [
+        "es-ex-map",
+        "es-ex-routing",
+        "es-ex-search"
+      ]
+    },
+    {
+      "id": "es-ga",
+      "name": "Galicia",
+      "files": [
+        "es-ga-map",
+        "es-ga-routing",
+        "es-ga-search"
+      ]
+    },
+    {
+      "id": "es-mc",
+      "name": "Murcia",
+      "files": [
+        "es-mc-map",
+        "es-mc-routing",
+        "es-mc-search"
+      ]
+    },
+    {
+      "id": "es-md",
+      "name": "Comunidad de Madrid",
+      "files": [
+        "es-md-map",
+        "es-md-routing",
+        "es-md-search"
+      ]
+    },
+    {
+      "id": "es-nc",
+      "name": "Navarra",
+      "files": [
+        "es-nc-map",
+        "es-nc-routing",
+        "es-nc-search"
+      ]
+    },
+    {
+      "id": "es-pv",
+      "name": "País Vasco",
+      "files": [
+        "es-pv-map",
+        "es-pv-routing",
+        "es-pv-search"
+      ]
+    },
+    {
+      "id": "es-ri",
+      "name": "La Rioja",
+      "files": [
+        "es-ri-map",
+        "es-ri-routing",
+        "es-ri-search"
+      ]
+    },
+    {
+      "id": "es-vc",
+      "name": "Comunidad Valenciana",
+      "files": [
+        "es-vc-map",
+        "es-vc-routing",
+        "es-vc-search"
+      ]
+    },
+    {
+      "id": "portugal",
+      "name": "Portugal continental",
+      "files": [
+        "portugal-map",
+        "portugal-routing",
+        "portugal-search"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "peninsula-iberica",
+      "name": "Toda la península ibérica",
+      "regions": [
+        "es-an",
+        "es-ar",
+        "es-as",
+        "es-cb",
+        "es-cl",
+        "es-cm",
+        "es-ct",
+        "es-ex",
+        "es-ga",
+        "es-md",
+        "es-mc",
+        "es-nc",
+        "es-pv",
+        "es-ri",
+        "es-vc",
+        "portugal",
+        "andorra"
+      ]
+    }
+  ]
+}
